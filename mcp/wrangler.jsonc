@@ -1,0 +1,6 @@
+{
+  "name": "dacdia-mcp",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "kv_namespaces": [{ "binding": "DRAFTS", "id": "cc4bb40084934f05a908a305096b413a" }]
+}
